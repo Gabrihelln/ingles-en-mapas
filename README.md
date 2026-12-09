@@ -8,5 +8,5 @@ Site estático (HTML, CSS e JS puros), pronto para a Vercel. Não precisa de bui
 3. Clique em **Deploy**. Cada push na branch `main` publica de novo sozinho.
 
 ## Pendências antes de anunciar
-- **Checkout:** Básico (US$ 5) na Kiwify, https://pay.kiwify.com/BbmMLlx. Falta o Completo (US$ 9), em `CHECKOUT.completo` no `site.js`. Os botões da oferta levam as UTMs do anúncio junto.
+- **Checkout (Kiwify):** Básico (US$ 5) https://pay.kiwify.com/BbmMLlx e Completo (US$ 9) https://pay.kiwify.com/P2EquUD, em `CHECKOUT` no `site.js`. Os botões da oferta levam as UTMs do anúncio junto.
 - **Meta Pixel:** ainda não instalado. Colar o código no `<head>` do `index.html`, no lugar do comentário "Meta Pixel". O evento CliqueCheckout já está pronto no `site.js`.

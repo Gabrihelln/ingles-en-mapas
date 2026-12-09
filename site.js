@@ -77,7 +77,7 @@ $('#faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p
 // Links del checkout. Pega aquí los links cuando los tengas.
 const CHECKOUT = {
   basico: "https://pay.kiwify.com/BbmMLlx",   // Plan Básico · US$ 5
-  completo: ""  // Plan Completo · US$ 9
+  completo: "https://pay.kiwify.com/P2EquUD"  // Plan Completo · US$ 9
 };
 
 // Pasa al checkout los parámetros que vinieron del anuncio (UTM, fbclid, etc.) para no perder el rastreo.

@@ -9,4 +9,4 @@ Site estático (HTML, CSS e JS puros), pronto para a Vercel. Não precisa de bui
 
 ## Pendências antes de anunciar
 - **Checkout (Kiwify):** Básico (US$ 5) https://pay.kiwify.com/BbmMLlx e Completo (US$ 9) https://pay.kiwify.com/P2EquUD, em `CHECKOUT` no `site.js`. Os botões da oferta levam as UTMs do anúncio junto.
-- **Meta Pixel:** ainda não instalado. Colar o código no `<head>` do `index.html`, no lugar do comentário "Meta Pixel". O evento CliqueCheckout já está pronto no `site.js`.
+- **Meta Pixel:** instalado (ID 1820128805704634), com PageView e o evento CliqueCheckout nos botões de compra.

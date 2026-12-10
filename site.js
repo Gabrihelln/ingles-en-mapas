@@ -8,11 +8,11 @@ const ico={
   ex:'<path d="M9 4h6v3H9zM7 5H5v16h14V5h-2M8 12l2 2 4-4M8 17h8"/>',
   warn:'<path d="M12 3 2 20h20zM12 10v4M12 17v.5"/>'};
 const feat=[
-  ['map','Un tema por mapa','Cada mapa explica un solo tema, en una página, con el bloque central y 6 cajas numeradas.'],
-  ['ear','Pronunciación como suena','Todo el inglés viene con la pronunciación escrita con letras del español: “gud mórning”, “zénk iu”.'],
+  ['map','Un tema por mapa','Cada mapa explica un solo tema, en una página, con el tema en el centro y cajas numeradas alrededor.'],
+  ['ear','Pronunciación como suena','Las palabras y expresiones clave vienen con la pronunciación escrita con letras del español: “gud mórning”, “zénk iu”.'],
   ['pic','Dibujos que ayudan a recordar','Muchas ilustraciones en cada página para que la palabra quede asociada a una imagen.'],
   ['chat','Ejemplos de la vida real','Frases que vas a usar en el trabajo, en viajes y en conversaciones, con su traducción.'],
-  ['ex','“Practica ahora”','Un ejercicio corto al final de cada mapa para fijar el tema en el momento.'],
+  ['ex','“Practica ahora”','4 ejercicios cortos al final de cada mapa para fijar el tema en el momento.'],
   ['warn','Los errores del hispanohablante','Las trampas que el español nos pone, avisadas en cada mapa y en un bloque solo para ellas.']];
 const benef=[
   ['Entiende la gramática de un vistazo','sin leer páginas y páginas de teoría.'],
@@ -31,7 +31,7 @@ const ideal=[
 const receber=[
   ['250 Mapas Visuales en PDF','Un tema por página, en formato horizontal, con dibujos, cajas de colores y conectores.'],
   ['10 Bloques en Orden','Primeros pasos, to be y to have, tiempos verbales, verbos, preguntas, preposiciones, adjetivos, vocabulario, conversaciones y errores típicos.'],
-  ['Pronunciación Como Suena','Cada palabra y frase escrita como se pronuncia, con letras del español.'],
+  ['Pronunciación Como Suena','Las palabras y expresiones clave escritas como se pronuncian, con letras del español.'],
   ['Ejemplos con Traducción','Frases de la vida real para usar en el trabajo, en viajes y en el día a día.'],
   ['1.000 Ejercicios “Practica ahora”','Cuatro ejercicios al final de cada mapa para fijar el tema.'],
   ['En el Celular o Impreso','PDF para leer en el celular, la tableta o la computadora, o imprimir.']];
@@ -53,11 +53,11 @@ const bonus=[
 const faq=[
   ['¿Necesito saber algo de inglés para empezar?','No. Los mapas empiezan desde el alfabeto y los saludos, y todo está explicado en español. Si ya sabes algo, puedes ir directo al bloque que necesites.'],
   ['¿El material es físico o digital? ¿Puedo verlo en el celular?','Es 100% digital. Son PDF en formato horizontal para ver en el celular, la tableta o la computadora, y también puedes imprimir los mapas que quieras.'],
-  ['¿Cómo funciona la pronunciación “como suena”?','Debajo de cada palabra o frase en inglés está escrito cómo se dice con letras del español, por ejemplo “thank you” = “zénk iu”. Así lees en voz alta sin adivinar.'],
+  ['¿Cómo funciona la pronunciación “como suena”?','Al lado de las palabras y expresiones clave en inglés está escrito cómo se dice con letras del español, por ejemplo “thank you” = “zénk iu”. Así lees en voz alta sin adivinar.'],
   ['¿Cuál es la diferencia entre el Plan Básico y el Plan Completo?','El Plan Básico tiene los 250 mapas visuales. El Plan Completo tiene los 250 mapas y además 4 bonos: Guía de Pronunciación, 100 Frases para Viajar, 50 Falsos Amigos y el Cuaderno con las respuestas de los ejercicios, por solo US$ 4 más.'],
   ['¿Cómo recibo el material?','Apenas se confirma el pago, el acceso llega al correo que indiques en la compra.'],
   ['¿Puedo comprar desde mi país?','Sí. El precio está en dólares y funciona desde cualquier país de América Latina. Tu banco hace la conversión a tu moneda local.'],
-  ['¿Cómo funciona la garantía?','Tienes 7 días para conocer el material. Si no te gusta, pide el reembolso por correo dentro de ese plazo y te devolvemos todo el valor.']];
+  ['¿Cómo funciona la garantía?','Tienes 7 días para conocer el material. Si no te gusta, pide el reembolso dentro de ese plazo y te devolvemos todo el valor.']];
 
 const $=s=>document.querySelector(s);
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico[k]}</svg>`;
